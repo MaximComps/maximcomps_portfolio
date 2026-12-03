@@ -5,11 +5,13 @@
 @property --ac { syntax: '<color>'; inherits: true; initial-value: #D4AF37; }
 @property --se { syntax: '<color>'; inherits: true; initial-value: #7A1E2C; }
 @property --de { syntax: '<color>'; inherits: true; initial-value: #FFB547; }
+/* --on : texte posé sur l'accent, noir ou blanc selon le contraste (calculé dans main.js) */
+@property --on { syntax: '<color>'; inherits: true; initial-value: #111111; }
 
 :root {
   --ease: cubic-bezier(.2, .7, .2, 1);
   --side: 89px;
-  transition: --bg 1.4s ease, --tx 1.4s ease, --ac 1.4s ease, --se 1.4s ease, --de 1.4s ease;
+  transition: --bg 1.4s ease, --tx 1.4s ease, --ac 1.4s ease, --se 1.4s ease, --de 1.4s ease, --on 1.4s ease;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -25,7 +27,7 @@ a { color: inherit; }
 .up { text-transform: uppercase; letter-spacing: .18em; }
 .accent { color: var(--ac); }
 .dim { opacity: .6; }
-.skip { position: absolute; left: -999px; top: 8px; z-index: 200; background: var(--ac); color: var(--bg); padding: 8px 13px; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 200; background: var(--ac); color: var(--on); padding: 8px 13px; }
 .skip:focus { left: 8px; }
 
 /* ---------- curseur : losange + point ---------- */
@@ -51,7 +53,7 @@ a { color: inherit; }
 /* ---------- boutons ---------- */
 .btn {
   display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 21px;
-  background: var(--ac); color: var(--bg); border: 0; font: inherit; font-size: 13px; font-weight: 700;
+  background: var(--ac); color: var(--on); border: 0; font: inherit; font-size: 13px; font-weight: 700;
   letter-spacing: .18em; text-transform: uppercase; text-decoration: none;
   outline: 1px solid var(--ac); outline-offset: 4px; transition: transform .5s var(--ease), outline-offset .5s var(--ease);
 }

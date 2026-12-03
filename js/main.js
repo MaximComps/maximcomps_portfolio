@@ -26,10 +26,18 @@
     ['Or pur', '#111111', '#F5EBD0', '#D4AF37', '#8C6A1C', '#FFFFFF', 1],
     ['Nuit cuivrée', '#0D1B2A', '#E8E2D6', '#C77D3A', '#1E3A5F', '#7FB7BE', 1]
   ];
+  // Texte sur l'accent : noir ou blanc, celui qui contraste le plus (luminance WCAG).
+  function onColor(hex) {
+    const L = [1, 3, 5].map((k) => parseInt(hex.substr(k, 2), 16) / 255)
+      .map((v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)))
+      .reduce((s, v, k) => s + v * [0.2126, 0.7152, 0.0722][k], 0);
+    return (L + 0.05) / 0.05 >= 1.05 / (L + 0.05) ? '#111111' : '#FFFFFF';
+  }
   function applyPalette(i) {
     const [n, bg, tx, ac, se, de, dark] = PALS[i];
     const r = document.documentElement.style;
     r.setProperty('--bg', bg); r.setProperty('--tx', tx); r.setProperty('--ac', ac); r.setProperty('--se', se); r.setProperty('--de', de);
+    r.setProperty('--on', onColor(ac));
     document.documentElement.classList.toggle('dark', !!dark);
     document.documentElement.classList.toggle('light', !dark);
     $('.palette-name').textContent = `Palette ${String(i + 1).padStart(2, '0')}/13 · ${n}`;
