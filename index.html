@@ -1,122 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maxim COMPS</title>
-    <script src="JS/anims.js" defer></script>
-    <link rel="icon" type="image/png" sizes="53x53" href="Images/Logos/logo_site.png">
-    <link rel="stylesheet" href="CSS/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAXIM COMPS</title>
+<meta name="description" content="Portfolio de Maxim Comps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:wght@500;600;700&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <div class="header-nom-du-site">
-            <h2>Maxim COMPS</h2>
-        </div>
-        <nav>
-            <ul class="header-nav-links">
-                <li><a href="index.html">Acceuil</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="experiences.html">Expériences</a></li>
-                <li><a href="competences.html">Compétences</a></li>
-            </ul>
-        </nav>
-        <div class="header-logo">
-            <img src="Images/Logos/logo.png" alt="Logo du Site">
-        </div>
-    </header>
+<a class="skip" href="#accueil">Aller au contenu</a>
 
-    <main>
-        <div class="top_background"><img src="Images/Logos/banderau_haut.png"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor-diamond"></div><div class="cursor-dot"></div></div>
 
-        <div id="biography">
-            <img src="Images/profil.jpg" alt="Photo Profil">
-            <div class="bio-text">
-                <h1>Maxim COMPS</h1>
-                <h2>À propos de moi</h2>
-                <p>Curieux, parfois exigeant envers moi-même et doté d’un certain sens de l’humour, j’ai surtout appris à évoluer et à gagner en maturité depuis ma majorité. Aujourd’hui, je cherche simplement à trouver ma place dans une société structurée par des règles modernes. Passionné par les jeux sous toutes leurs formes, les univers fictifs de l’animation et du dessin, ainsi que par différentes formes d’art, j’apprécie particulièrement l’individualité et la créativité chez les femmes et les hommes.</p>
-                <p>Ma motivation principale est le profit ardemment mérité par un travail fourni avec effort et considération. C’est ainsi que je souhaite développer mes compétences et approfondir cette envie insatiable d’apprendre. Ce défaut de perfectionnisme que j’ai est aussi une qualité majeure lorsqu’il s’agit de m’acharner à trouver la seule et unique perfection parmi les 14 000 605 possibilités.</p>
-                <p>Bref, il suffit de me connaître et que je m’adapte totalement à mon environnement et aux autres pour que je sois optimisé et prêt à devenir un rouage du mécanisme de la grande entreprise qu’est le monde du travail.</p>
+<header class="nav" id="nav">
+  <a class="brand" href="#accueil" aria-label="Accueil">
+    <span class="brand-spiral" data-spiral="logo"></span>
+    <span class="brand-name imp" data-text="title"></span>
+  </a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  <nav class="menu" id="menu" aria-label="Menu principal"></nav>
+  <div class="palette">
+    <span class="mono up palette-name" aria-live="polite"></span>
+    <button class="btn ghost small" type="button" id="reroll" aria-label="Tirer une autre palette">↻<span class="hide-sm"> Palette</span></button>
+  </div>
+</header>
 
-                <h2>À l'avenir</h2>
-                <p>Pour mon avenir professionnel, je recherche une profession stable dans l'ingénierie, domaine que je considère comme le plus intéressant à long terme. Les spécialisations très polyvalentes et les réorientations faciles d’accès constituent également un argument intéressant.</p>
-                <p>Pour mon avenir personnel, je souhaite écrire mon roman, qui abordera des sujets complexes sur lesquels je veux développer ma pensée philosophique et culturelle. Les thèmes traités vont de la paternité à la vengeance, en passant par la quête impossible de la perfection.</p>
+<main id="accueil">
 
-                <p>"Je suis affamé de ma vie, et je rêve de la fin de cette faim." extrait de mon roman, Giamorte</p>
-            </div>
-        </div>
+  <!-- 01 HÉRO -->
+  <section class="hero">
+    <div class="side side-left" data-side="hero"></div>
+    <div class="hero-info">
+      <div class="kicker mono up rv" data-text="hero.kicker"></div>
+      <div class="wall-slot rv" data-wall="hero" data-width="400" data-fs="110"></div>
+      <dl class="details rv" data-details="hero.details"></dl>
+      <p class="quote rv" data-text="hero.quote"></p>
+      <div class="actions rv">
+        <button class="btn" type="button" data-popup="hero" data-text="hero.button"></button>
+        <a class="btn ghost" href="#collection" data-text="hero.button2"></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="tex" data-texture="marbre" alt="" aria-hidden="true">
+      <div class="sweep" aria-hidden="true"></div>
+      <div class="hero-wall" data-wall="title"></div>
+      <div class="hero-spiral" data-spiral="hero"></div>
+      <div class="hero-photo rv" data-img="hero.image" data-label="Portrait"></div>
+      <span class="serial mono" data-text="hero.serial"></span>
+    </div>
+    <div class="side side-right" data-side="heroRight"></div>
+  </section>
 
-        <h2 class="pj-header-chs"> PROJETS</h2>
-        <div class="pj-chs">
-            <button class="arrow left" id="pj-arrow-left">❮</button>
+  <div class="gap"></div>
 
-            <div class="pj-chs-left">
-                <img id="pj-bande-img" src="Images/Projets/chaine-de-production_cover.jpg" alt="image">
-            </div>
+  <!-- 02 COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="side side-left" data-side="collection"></div>
+    <div class="col-info">
+      <div class="kicker mono up rv" data-text="collection.kicker"></div>
+      <div class="wall-slot rv" data-wall="collection" data-width="400" data-fs="110" data-crop="1"></div>
+      <p class="tags mono up rv" data-text="collection.tags"></p>
+    </div>
+    <div class="tiles" data-tiles></div>
+    <div class="side side-right" data-side="collectionRight"></div>
+  </section>
 
-            <button class="arrow right" id="pj-arrow-right">❯</button>
+  <div class="gap"></div>
 
-            <div class="pj-chs-right">
-                <h3 id="pj-bande-title">CHAINE DE PRODUCTION [AUTOM S2]</h3>
-                <p id="pj-bande-text">C’est un projet de chaîne de production automatisée sur Control Expert où chaque pièce est acheminée et triée selon son type, la station 4 assurant le tri précis vers les zones dédiées, avec des améliorations comme le comptage des pièces et la gestion des dépôts pour garantir un fonctionnement fluide et sans erreur.</p>
-                <a id="pj-bande-link" href="projet-chainedeproduction.html" class="btn">En savoir plus</a>
-            </div>
-        </div>
+  <!-- 03 CARTES -->
+  <section class="cards-section">
+    <div class="side side-left" data-side="cards"></div>
+    <div class="deck" data-deck></div>
+    <div class="cards-info">
+      <div class="kicker mono up rv" data-text="cards.kicker"></div>
+      <div class="wall-slot rv" data-wall="cards" data-width="400" data-fs="120"></div>
+      <a class="btn rv" href="#accueil" data-text="cards.button"></a>
+    </div>
+    <div class="side side-right" data-side="cardsRight"></div>
+  </section>
 
-        <a id="pj-all-btn" href="projets.html" class="black-btn">
-            <span>Voir tous les projets</span>
-            <img src="Images/Icones/lien-externe.png" class="btn-icon">
-        </a>
+  <div class="gap"></div>
 
-        <!-- <h2 class="exp-header-chs"> EXPERIENCES</h2>
-        <div class="exp-chs">
-            <div class="exp-chs-right">
-                <h3 id="exp-bande-title">Stage Max Technologies Europe [2021]</h3>
-                <p id="exp-bande-text">Ceci est la description du premier élément.</p>
-                <a id="exp-bande-link" href="experiences.html" class="btn">En savoir plus</a>
-            </div>
+  <!-- 04 CITATION -->
+  <section class="quote-section">
+    <div class="koi-lane" aria-hidden="true"><div class="koi-swim"><div class="koi-wiggle" data-icon="koi"></div></div></div>
+    <p class="big-quote rv" data-text="quote.text"></p>
+    <p class="mono up quote-author rv" data-text="quote.author"></p>
+  </section>
 
-            <div class="exp-chs-left">
-                <button class="arrow left" id="exp-arrow-left">❮</button>
-                <img id="exp-bande-img" src="img1.jpg" alt="image">
-                <button class="arrow right" id="exp-arrow-right">❯</button>
-            </div>
-        </div> -->
+  <div class="gap"></div>
 
-        <div class="bot_background"><img src="Images/Logos/banderau_bas.png"></div>
-    </main>
+  <!-- 05 CONTACT -->
+  <footer class="contact" id="contact">
+    <div class="side side-right" data-side="end"></div>
+    <div class="contact-info">
+      <div class="kicker mono up" data-text="contact.kicker"></div>
+      <ul class="contact-lines" data-list="contact.lines"></ul>
+      <p class="mono up dim" data-text="contact.small"></p>
+    </div>
+    <div class="wall-slot contact-wall rv" data-wall="contact" data-width="700" data-fs="200" data-accent="1"></div>
+    <p class="credits mono">Textures : Wikimedia Commons, Openverse. Icônes : uix (MIT), game-icons.net (CC BY 3.0).</p>
+  </footer>
+</main>
 
-    <footer>
-        <div class="footer-container">
-            <div class="footer-list">
-                <h4 class="footer-list-title">Infos Supplémentaires</h4>
-                <ul class="footer-list-elements">
-                    <li><img src="Images/Icones/email.png" alt="Logo Mail"> maxim.comps@gmail.com</li>
-                    <li><img src="Images/Icones/mobile.png" alt="Logo Mobile"> 06 69 38 06 27</li>
-                    <li><img src="Images/Icones/adresse.png" alt="Logo Adresse"> 118 Route de Narbonne, Tripode C, Toulouse 31400</li>
-                </ul>
-            </div>
+<div class="toast" role="status" aria-live="polite"></div>
 
-            <div class="footer-list">
-                <h4 class="footer-list-title">Contacts</h4>
-                <ul class="footer-list-elements">
-                    <li><img src="Images/Icones/linkedin.png" alt="Logo LinkedIn"><a href="https://www.linkedin.com/in/maxim-comps-624720350" target="_blank"> LinkedIn</a></li>
-                    <li><img src="Images/Icones/gitlab.png" alt="Logo GitHub"><a href="https://github.com/MaximComps" target="_blank"> GitHub</a></li>
-                    <li><img src="Images/Icones/instagram.png" alt="Logo Instagram"><a href="https://www.instagram.com/maxim.comps/?next=%2F" target="_blank"> Instagram</a></li>
-                </ul>
-            </div>
+<div class="popup" hidden>
+  <div class="popup-box" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="popup-img" data-popup-img></div>
+    <div class="popup-body">
+      <div class="mono up accent" data-popup-num></div>
+      <h2 class="imp" id="popup-title" data-popup-title></h2>
+      <p data-popup-text></p>
+      <button class="btn" type="button" data-close>Fermer ✕</button>
+    </div>
+  </div>
+</div>
 
-            <div class="footer-list">
-                <h4 class="footer-list-title">Pièces Jointes</h4>
-                <ul class="footer-list-elements">
-                    <li><img src="Images/Icones/fichier.png" alt="Logo Fichier"><a href="Documents/CV_Maxim_COMPS.pdf" download> CV</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-mention">
-                <p>© Maxim COMPS, 2025 Tous droits reservés.</p>
-            </div>
-        </div>
-    </footer>
+<script src="js/content.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
